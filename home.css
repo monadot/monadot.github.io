@@ -137,3 +137,13 @@ footer {
 }
 footer a { color: var(--fg); }
 .nowrap { white-space: nowrap; }
+.top-right { display: flex; align-items: center; gap: 10px; }
+.ig {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--chip); color: var(--muted);
+}
+.ig svg { width: 18px; height: 18px; }
+.ig:hover { color: var(--fg); }
+.ig:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.foot-links { display: flex; gap: 16px; flex-wrap: wrap; }
