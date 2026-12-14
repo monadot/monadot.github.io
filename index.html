@@ -1,53 +1,290 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Monadot Studio apps</title>
-  <meta name="description" content="Android apps by Monadot Studio">
-  <link rel="stylesheet" href="/style.css">
+  <title>Monadot Studio</title>
+  <meta name="description" content="Apps and games by Monadot Studio: JoyGPS, FoldStand, Tempona, Block Fire, Beat Flip and more.">
+  <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="/assets/brand/favicon-64.png">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="/home.css">
+  <script>
+    // 저장된 선택 → 브라우저 언어 순. 한국어가 아니면 영어.
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      var lang = saved || ((navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en');
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.lang = lang;
+    })();
+  </script>
 </head>
 <body>
-<main>
-  <header class="site">
-    <h1>Monadot Studio</h1>
-    <p>Android apps</p>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/"><img class="logo" src="/assets/brand/logo-160.png" alt="" width="40" height="40">Monadot Studio</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko">한국어</button>
+      <button type="button" data-set-lang="en">English</button>
+    </div>
   </header>
 
-  <section class="card">
-    <h2>JoyGPS – Fake GPS &amp; Joystick</h2>
-    <p>Simulate your location with a map, a floating joystick, and routes.</p>
-    <div class="links">
-      <a href="/joygps/privacy.html">Privacy Policy</a>
-      <a href="/joygps/privacy.html#ko">개인정보처리방침</a>
-      <a href="/joygps/terms.html">Terms of Service</a>
-      <a href="/joygps/terms.html#ko">이용약관</a>
+  <section class="hero">
+    <h1>
+      <span class="t" lang="ko">작지만 쓸모 있는<br>앱을 만듭니다</span>
+      <span class="t" lang="en">Small apps,<br>genuinely useful</span>
+    </h1>
+    <p>
+      <span class="t" lang="ko">모나닷 스튜디오는 매일 손이 가는 도구와 가볍게 즐기는 게임을 만드는 <span class="nowrap">1인 스튜디오입니다.</span></span>
+      <span class="t" lang="en">Monadot Studio is a one-person studio making everyday tools and light, playful games.</span>
+    </p>
+  </section>
+
+  <!-- ===== Android 앱 (Google Play) ===== -->
+  <section class="group" aria-labelledby="g-android">
+    <div class="group-head">
+      <h2 id="g-android"><span class="t" lang="ko">Android 앱</span><span class="t" lang="en">Android apps</span></h2>
+      <span class="count">Google Play</span>
+    </div>
+    <div class="grid">
+
+      <article class="app" style="--tint:#ff3b4f">
+        <div class="app-head">
+          <img class="icon" src="/assets/apps/joygps.png" alt="" width="64" height="64">
+          <div>
+            <h3>JoyGPS</h3>
+            <p class="sub"><span class="t" lang="ko">가상 위치 · 조이스틱</span><span class="t" lang="en">Fake GPS &amp; Joystick</span></p>
+          </div>
+        </div>
+        <p class="desc">
+          <span class="t" lang="ko">지도에서 위치를 정하고, 떠 있는 조이스틱으로 걷거나 경로를 따라 자동으로 이동해 보세요.</span>
+          <span class="t" lang="en">Pick a spot on the map, then walk with a floating joystick or follow a route automatically.</span>
+        </p>
+        <ul class="tags">
+          <li><span class="t" lang="ko">위치</span><span class="t" lang="en">Location</span></li>
+          <li><span class="t" lang="ko">조이스틱</span><span class="t" lang="en">Joystick</span></li>
+          <li><span class="t" lang="ko">경로 재생</span><span class="t" lang="en">Routes</span></li>
+        </ul>
+        <div class="actions">
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.birooh.joygps">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z"/></svg>
+            Google Play
+          </a>
+          <nav class="legal">
+            <a href="/joygps/privacy.html" data-ko-href="/joygps/privacy.html#ko"><span class="t" lang="ko">개인정보처리방침</span><span class="t" lang="en">Privacy</span></a>
+            <a href="/joygps/terms.html" data-ko-href="/joygps/terms.html#ko"><span class="t" lang="ko">이용약관</span><span class="t" lang="en">Terms</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="app" style="--tint:#ff5c9a">
+        <div class="app-head">
+          <img class="icon" src="/assets/apps/tempona.png" alt="" width="64" height="64">
+          <div>
+            <h3>Tempona</h3>
+            <p class="sub"><span class="t" lang="ko">메트로놈</span><span class="t" lang="en">Metronome</span></p>
+          </div>
+        </div>
+        <p class="desc">
+          <span class="t" lang="ko">휴대폰과 폴더블을 위한 메트로놈. 프리셋, 연습 도구, 테마를 담았고 친구와 프리셋을 링크로 나눌 수 있어요.</span>
+          <span class="t" lang="en">A metronome for phones and foldables, with presets, practice tools and themes. Share presets with a link.</span>
+        </p>
+        <ul class="tags">
+          <li><span class="t" lang="ko">음악</span><span class="t" lang="en">Music</span></li>
+          <li><span class="t" lang="ko">연습</span><span class="t" lang="en">Practice</span></li>
+          <li><span class="t" lang="ko">폴더블</span><span class="t" lang="en">Foldables</span></li>
+        </ul>
+        <div class="actions">
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.tempona.app">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z"/></svg>
+            Google Play
+          </a>
+          <nav class="legal">
+            <a href="/tempona/privacy/" data-ko-href="/tempona/privacy/ko/"><span class="t" lang="ko">개인정보처리방침</span><span class="t" lang="en">Privacy</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="app" style="--tint:#8a7cff">
+        <div class="app-head">
+          <img class="icon" src="/assets/apps/foldstand.png" alt="" width="64" height="64">
+          <div>
+            <h3>FoldStand</h3>
+            <p class="sub"><span class="t" lang="ko">거울 · 셀카 카메라</span><span class="t" lang="en">Mirror &amp; Selfie Camera</span></p>
+          </div>
+        </div>
+        <p class="desc">
+          <span class="t" lang="ko">폴더블 폰을 반쯤 접어 세우면, 그대로 탁상 거울이자 셀카 카메라가 됩니다.</span>
+          <span class="t" lang="en">Half-fold your foldable and stand it up: it becomes a tabletop mirror and selfie camera.</span>
+        </p>
+        <ul class="tags">
+          <li><span class="t" lang="ko">폴더블</span><span class="t" lang="en">Foldables</span></li>
+          <li><span class="t" lang="ko">거울</span><span class="t" lang="en">Mirror</span></li>
+          <li><span class="t" lang="ko">카메라</span><span class="t" lang="en">Camera</span></li>
+        </ul>
+        <div class="actions">
+          <a class="cta" href="https://play.google.com/store/apps/details?id=app.foldstand">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z"/></svg>
+            Google Play
+          </a>
+          <nav class="legal">
+            <a href="/foldstand/privacy.html" data-ko-href="/foldstand/privacy.html#ko"><span class="t" lang="ko">개인정보처리방침</span><span class="t" lang="en">Privacy</span></a>
+            <a href="/foldstand/terms.html" data-ko-href="/foldstand/terms.html#ko"><span class="t" lang="ko">이용약관</span><span class="t" lang="en">Terms</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="app" style="--tint:#7aa8ff">
+        <div class="app-head">
+          <img class="icon" src="/assets/apps/blockfire.png" alt="" width="64" height="64">
+          <div>
+            <h3>Block Fire</h3>
+            <p class="sub"><span class="t" lang="ko">퍼즐 디펜스 로그라이크</span><span class="t" lang="en">Puzzle defense roguelike</span></p>
+          </div>
+        </div>
+        <p class="desc">
+          <span class="t" lang="ko">떨어지는 블록을 쌓아 몰려오는 몬스터를 막아내세요. 판마다 달라지는 강화로 더 멀리 버텨 보세요.</span>
+          <span class="t" lang="en">Stack falling blocks to hold back waves of monsters, and pick new upgrades every run to survive longer.</span>
+        </p>
+        <ul class="tags">
+          <li><span class="t" lang="ko">게임</span><span class="t" lang="en">Game</span></li>
+          <li><span class="t" lang="ko">퍼즐</span><span class="t" lang="en">Puzzle</span></li>
+          <li><span class="t" lang="ko">로그라이크</span><span class="t" lang="en">Roguelike</span></li>
+        </ul>
+        <div class="actions">
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.blockfire.game">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z"/></svg>
+            Google Play
+          </a>
+        </div>
+      </article>
+
     </div>
   </section>
 
-  <section class="card">
-    <h2>FoldStand – Mirror &amp; Selfie Camera</h2>
-    <p>A tabletop mirror and selfie camera for half-folded foldable phones.</p>
-    <div class="links">
-      <a href="/foldstand/privacy.html">Privacy Policy</a>
-      <a href="/foldstand/privacy.html#ko">개인정보처리방침</a>
-      <a href="/foldstand/terms.html">Terms of Service</a>
-      <a href="/foldstand/terms.html#ko">이용약관</a>
+  <!-- ===== 웹 (브라우저에서 바로) ===== -->
+  <section class="group" aria-labelledby="g-web">
+    <div class="group-head">
+      <h2 id="g-web"><span class="t" lang="ko">웹에서 바로</span><span class="t" lang="en">On the web</span></h2>
+      <span class="count"><span class="t" lang="ko">설치 없이 브라우저에서</span><span class="t" lang="en">No install needed</span></span>
     </div>
-  </section>
+    <div class="grid">
 
-  <section class="card">
-    <h2>Tempona – Metronome</h2>
-    <p>A metronome for phones and foldables, with presets, practice tools and themes.</p>
-    <div class="links">
-      <a href="/tempona/privacy/">Privacy Policy</a>
-      <a href="/tempona/privacy/ko/">개인정보처리방침</a>
+      <article class="app" style="--tint:#c9a46a">
+        <div class="app-head">
+          <img class="icon" src="/assets/apps/copypilsa.svg" alt="" width="64" height="64">
+          <div>
+            <h3>카피필사기</h3>
+            <p class="sub"><span class="t" lang="ko">광고 카피 필사 연습</span><span class="t" lang="en">Ad-copy typing practice (Korean)</span></p>
+          </div>
+        </div>
+        <p class="desc">
+          <span class="t" lang="ko">좋은 광고 카피를 한 글자씩 따라 쓰며 문장의 구조와 호흡, 단어 선택을 몸으로 익혀 보세요.</span>
+          <span class="t" lang="en">Type out great Korean ad copy letter by letter to learn its structure, rhythm and word choice.</span>
+        </p>
+        <ul class="tags">
+          <li><span class="t" lang="ko">글쓰기</span><span class="t" lang="en">Writing</span></li>
+          <li><span class="t" lang="ko">카피라이팅</span><span class="t" lang="en">Copywriting</span></li>
+          <li><span class="t" lang="ko">타자</span><span class="t" lang="en">Typing</span></li>
+        </ul>
+        <div class="actions">
+          <a class="cta" href="https://www.copypilsa.com">
+            <span class="t" lang="ko">시작하기</span><span class="t" lang="en">Open</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <nav class="legal">
+            <a href="https://www.copypilsa.com/privacy"><span class="t" lang="ko">개인정보처리방침</span><span class="t" lang="en">Privacy</span></a>
+            <a href="https://www.copypilsa.com/terms"><span class="t" lang="ko">이용약관</span><span class="t" lang="en">Terms</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="app" style="--tint:#3ec8ff">
+        <div class="app-head">
+          <img class="icon" src="/assets/apps/beatflip.png" alt="" width="64" height="64">
+          <div>
+            <h3>Beat Flip</h3>
+            <p class="sub"><span class="t" lang="ko">원터치 리듬게임</span><span class="t" lang="en">One-tap rhythm game</span></p>
+          </div>
+        </div>
+        <p class="desc">
+          <span class="t" lang="ko">카드 4장이 한 마디! 매 마디 바뀌는 카드를 보고 리듬대로 탭하세요. 무한 모드 순위에도 도전해 보세요.</span>
+          <span class="t" lang="en">Four cards make a bar. Watch them flip and tap to the rhythm, then climb the endless-mode leaderboard.</span>
+        </p>
+        <ul class="tags">
+          <li><span class="t" lang="ko">게임</span><span class="t" lang="en">Game</span></li>
+          <li><span class="t" lang="ko">리듬</span><span class="t" lang="en">Rhythm</span></li>
+          <li><span class="t" lang="ko">순위</span><span class="t" lang="en">Leaderboard</span></li>
+        </ul>
+        <div class="actions">
+          <a class="cta" href="https://playbeatflip.com">
+            <span class="t" lang="ko">플레이하기</span><span class="t" lang="en">Play now</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <nav class="legal">
+            <a href="https://playbeatflip.com/privacy.html"><span class="t" lang="ko">개인정보처리방침</span><span class="t" lang="en">Privacy</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="app" style="--tint:#e8b04a">
+        <div class="app-head">
+          <img class="icon" src="/assets/apps/nyangchamp.svg" alt="" width="64" height="64">
+          <div>
+            <h3>냥챔</h3>
+            <p class="sub"><span class="t" lang="ko">고양이 챔피언 메이커</span><span class="t" lang="en">Cat champion maker (Korean)</span></p>
+          </div>
+        </div>
+        <p class="desc">
+          <span class="t" lang="ko">내 고양이는 어떤 챔피언 포지션일까? 설문에 답하면 우리 고양이만의 챔피언 카드를 만들어 드려요.</span>
+          <span class="t" lang="en">Which champion role fits your cat? Answer a short survey and get a champion card made just for your cat.</span>
+        </p>
+        <ul class="tags">
+          <li><span class="t" lang="ko">고양이</span><span class="t" lang="en">Cats</span></li>
+          <li><span class="t" lang="ko">테스트</span><span class="t" lang="en">Quiz</span></li>
+        </ul>
+        <div class="actions">
+          <a class="cta" href="https://nyang-champ.vercel.app">
+            <span class="t" lang="ko">해 보기</span><span class="t" lang="en">Try it</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <footer>
-    Contact: <a href="mailto:monadot.studio@gmail.com">monadot.studio@gmail.com</a>
+    <span>© <span id="year">2026</span> Monadot Studio · 모나닷 스튜디오</span>
+    <span><span class="t" lang="ko">문의</span><span class="t" lang="en">Contact</span> · <a href="mailto:monadot.studio@gmail.com">monadot.studio@gmail.com</a></span>
   </footer>
-</main>
+
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('[data-set-lang]');
+    var legal = document.querySelectorAll('a[data-ko-href]');
+    legal.forEach(function (a) { a.setAttribute('data-en-href', a.getAttribute('href')); });
+    function apply(lang) {
+      root.setAttribute('data-lang', lang);
+      root.lang = lang;
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)); });
+      // 정책 문서 링크도 고른 언어 쪽으로
+      legal.forEach(function (a) { a.setAttribute('href', a.getAttribute(lang === 'ko' ? 'data-ko-href' : 'data-en-href')); });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        try { localStorage.setItem('lang', b.dataset.setLang); } catch (e) {}
+        apply(b.dataset.setLang);
+      });
+    });
+    apply(root.getAttribute('data-lang'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+</script>
 </body>
 </html>
